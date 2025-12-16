@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.left {
+    height: 500px;
+  flex: 2;
+  padding: 20px;
+  background: cornflowerblue;
+}
+.right {
+  flex: 1;
+  padding: 20px;
+  background: pink;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  padding: 10px 20px;
+}
+
+.logo {
+  color: white;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.menu li {
+  color: white;
+  cursor: pointer;
+}
+
+ @media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  } 
+
+  .menu {
+    flex-direction: column;
+    width: 100%
+  }
+}
+
+</style>
+</head>
+<body>
+    <nav class="navbar">
+  <h2 class="logo">MySite</h2>
+  <ul class="menu">
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+     <div class="container">
+  <div class="left">
+    <h2>Main Content</h2>
+    <p>This is the main section</p>
+  </div>
+
+  <div class="right">
+    <h3>Sidebar</h3>
+    <p>This is the Sidebar</p>
+  </div>
+</div>
+</body>
+</html>
